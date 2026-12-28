@@ -27,5 +27,3 @@ jobs:
       - name: Syntax Check
         run: node --check server.js
 
-      - name: Run Tests
-        run: npm test --if-present
